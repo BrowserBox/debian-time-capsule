@@ -44,7 +44,7 @@ Post it in [GitHub Discussions](https://github.com/Victxrlarixs/debian-cde/discu
 
 ### Optional BrowserBox Mode
 
-If you serve the app with BrowserBox assets available at the same origin, append `?browserbox=1` to enable the BrowserBox-backed Netscape integration without changing the default standalone experience.
+If you serve the app with BrowserBox assets available at the same origin, append `?browserbox=1` to enable the BrowserBox-backed Netscape integration without changing the default standalone experience. [Evaluate BrowserBox](https://browserbox.io/go/gh-debian-time-capsule-readme?to=evaluate).
 
 ---
 
